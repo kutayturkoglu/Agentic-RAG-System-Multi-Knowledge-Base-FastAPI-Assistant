@@ -1,0 +1,39 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.vscode/
+.idea/
+.DS_Store
+
+# Data & Cache
+data/
+mlruns/
+outputs/
+cache/
+artifacts/
+models/
+runs/
+
+# Notebooks
+*.ipynb
+*.ipynb_checkpoints/
+
+# Docker & build stuff
+*.pid
+*.sock
+*.tar
+*.bak
+*.old
+docker-compose.override.yml
+
+# Environment
+.env
+.envrc
+venv/
+.venv/
+
+# Secrets
+secret_*
+keys/
+credentials.json

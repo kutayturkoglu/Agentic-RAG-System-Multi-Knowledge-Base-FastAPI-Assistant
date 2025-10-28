@@ -1,0 +1,73 @@
+# ================================
+# ⚙️ Python & Environment
+# ================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.env
+.env
+.venv/
+venv/
+.envrc
+*.egg-info/
+
+# ================================
+# Data & Cache
+# ================================
+data/
+cache/
+outputs/
+runs/
+models/
+*.faiss
+*.pkl
+
+# ================================
+# Notebooks
+# ================================
+*.ipynb_checkpoints
+.ipynb_checkpoints/
+
+# ================================
+# VSCode / IDE
+# ================================
+.vscode/
+.idea/
+.DS_Store
+
+# ================================
+# Docker
+# ================================
+*.pid
+*.sock
+*.tar
+*.bak
+*.old
+docker-compose.override.yml
+
+# ================================
+# MLflow / DVC / Experiments
+# ================================
+mlruns/
+.dvc/
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local
+
+# ================================
+# Build / Distribution
+# ================================
+build/
+dist/
+*.egg
+*.whl
+
+# ================================
+# Secrets & Keys
+# ================================
+secret_*
+keys/
+private/
+credentials.json
